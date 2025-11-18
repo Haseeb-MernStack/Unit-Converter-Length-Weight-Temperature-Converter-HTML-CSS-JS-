@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Unit Converter</h2>
+    <p class="muted">Select type, enter value and see conversion instantly.</p>
+
+    <label for="type">Type</label>
+    <select id="type">
+      <option value="length">Length</option>
+      <option value="weight">Weight</option>
+      <option value="temperature">Temperature</option>
+    </select>
+
+    <div class="row">
+      <div>
+        <label for="fromUnit">From</label>
+        <select id="fromUnit"></select>
+      </div>
+      <div>
+        <label for="toUnit">To</label>
+        <select id="toUnit"></select>
+      </div>
+    </div>
+
+    <label for="value">Value</label>
+    <input id="value" type="number" placeholder="Enter number" />
+
+    <div class="result" id="result">—</div>
+
+    <p class="muted small">
+      Supports km, m, cm, mi, ft, kg, g, lb, oz, °C, °F, K
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
